@@ -153,6 +153,6 @@ Bankrupt firms are shown to have higher debt ratio and lower net worth and retai
 ---
 By the calculation of p value(the significance of feature between bankrupt and non-bankrupt), all features above have value significantly lower 1e^-10, which indicate there are a strong difference of these features between bankrupt and non-bankrupt firms.
 
-## 6. Key Insights / Summary
+## 5. Key Insights / Summary
 By using cohens_d to calculate the standard deviation between bankrupt and non-bankrupt firms of three categories, we get to the conclusion that
 profitability category has the highest standard deviation. Therefore, profitability(including net income, persist eps, total expense, etc) should be the most important factor for the firm to consider in order to minimize the chance for going bankrupt.
